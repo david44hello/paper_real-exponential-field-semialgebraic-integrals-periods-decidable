@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, please cite it as below."
+type: article
+title: "The Real Exponential Field Expanded by Semialgebraic Integrals and Restricted Periods Is Decidable"
+version: "2"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25163620"
+url: "https://github.com/david44hello/paper_real-exponential-field-semialgebraic-integrals-periods-decidable"
+authors:
+  - family-names: Goel
+    given-names: Dave
+    orcid: "https://orcid.org/0009-0008-7568-1943"
